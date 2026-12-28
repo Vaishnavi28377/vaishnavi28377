@@ -16,7 +16,7 @@
 ```python
 curiosity = ["AI", "Data", "Space", "Nature"]
 currently_building = "Ideas into intelligent solutions"
-life_motto = "Stay curious. Think deeply. Create boldly."
+life_motto = "Stay curious. Think and deplo0o0o0o0o0o0oy. Create boldly."
 ```
 
 - 🧠 Exploring AI/ML and Data Science
